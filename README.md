@@ -1,16 +1,16 @@
-## Hi there 👋
+<p align="center"><img src="KODEPITOME_LOGO_ANIMATED.gif" alt="KODEPITOME" width="320"></p>
 
-<!--
-**KODEPITOME/KODEPITOME** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# KODEPITOME
 
-Here are some ideas to get you started:
+### THE FUTURE OF CODE WITH SOUL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Original software and digital worlds — built, not templated.
+
+- **Platforms:** Apple · Google Play · Microsoft
+- **Frontiers:** Meta Display · VR · 3D animation · digital worlds
+- **Craft:** Unreal Engine · Blender · Swift · modern web
+
+Repositories will appear here as projects reach release quality.
+Until then, this is the front door.
+
+**Follow the build:** Instagram [@kodepitome](https://www.instagram.com/kodepitome) · Facebook [Kodepitome](https://www.facebook.com/profile.php?id=61598206229024)
